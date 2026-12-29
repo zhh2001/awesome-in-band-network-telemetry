@@ -8,7 +8,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 
 ### 2026
 
-- **TT-INT** — A time-threshold-based lightweight INT scheme for P4-enabled programmable networks — *IEEE TNSM*. [Paper](https://doi.org/10.1109/TNSM.2026.3688086)
+- **TT-INT** — A time-threshold-based lightweight INT scheme for P4-enabled programmable networks — *IEEE TNSM*. [Paper](https://doi.org/10.1109/TNSM.2026.3688086) [Code](https://github.com/zhh2001/TT-INT)
 - **SecureINT** — Toward security-enhanced INT in programmable networks — *IEEE TNSM*. [Paper](https://doi.org/10.1109/TNSM.2024.3504563)
 - **Deep-INT** — A generic and tunable in-band network telemetry orchestration system — *IEEE ToN*. [Paper](https://doi.org/10.1109/TON.2026.3755029)
 - **SRv6-INTO** — High-yield in-band network telemetry in resource constrained IPv6 networks — *IEEE TMC*. [Paper](https://doi.org/10.1109/TMC.2026.3740290)
