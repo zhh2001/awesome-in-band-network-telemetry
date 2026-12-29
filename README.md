@@ -120,7 +120,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **VXLAN-based INT** — INT for overlay network monitoring — *IEEE INFOCOM Workshops*. [Paper](https://doi.org/10.1109/INFOCOMWKSHPS51825.2021.9484508) [Code](https://github.com/graytower/INT_Overlay)
 - **INT-probe** — Lightweight in-band network-wide telemetry with stationary probes — *IEEE ICDCS*. [Paper](https://doi.org/10.1109/ICDCS51616.2021.00090) [Code](https://github.com/graytower/INT_Probe)
 - **LINT** — Accuracy-adaptive and lightweight in-band network telemetry — *IFIP/IEEE IM*. [Paper](https://ieeexplore.ieee.org/document/9464012)
-- Enabling in-band network telemetry in software-based virtual switches — *IEEE GLOBECOM*. [Paper](https://doi.org/10.1109/GLOBECOM46510.2021.9685530)
+- Enabling in-band network telemetry in software-based virtual switches — *IEEE GLOBECOM*. [Paper](https://doi.org/10.1109/GLOBECOM46510.2021.9685530) [Code](https://github.com/graytower/OVS_VPP_INT)
 - Orchestrating probabilistic in-band network telemetry for network monitoring — *ICCC*. [Paper](https://doi.org/10.1109/ICCC54389.2021.9674307)
 - In-band network telemetry task orchestration based on multi-objective optimization — *APNOMS*. [Paper](https://doi.org/10.23919/APNOMS52696.2021.9562646)
 - A flexible P4-based pin-point in-band network monitoring — *APNOMS*. [Paper](https://doi.org/10.23919/APNOMS52696.2021.9562620)
