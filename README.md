@@ -8,7 +8,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 
 ### 2027
 
-- **INT-react** — An O(E) path planner for SR-driven lightweight network-wide telemetry with IP-in-IP — *IEEE ToN*. [Paper](https://doi.org/10.1109/TON.2026.3761670)
+- **INT-react** — An O(E) path planner for SR-driven lightweight network-wide INT with IP-in-IP — *IEEE ToN*. [Paper](https://doi.org/10.1109/TON.2026.3761670)
 
 ### 2026
 
