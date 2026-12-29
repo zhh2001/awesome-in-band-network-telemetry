@@ -134,7 +134,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **FS-INT** — Flexible sampling-based in-band network telemetry in programmable data plane — *ICT Express*. [Paper](https://doi.org/10.1016/j.icte.2019.08.005)
 - **S-INT** — Towards in-band telemetry for self-driving wireless networks — *IEEE INFOCOM Workshops*. [Paper](https://doi.org/10.1109/INFOCOMWKSHPS50562.2020.9162923)
 - **Fast-INT** — Light-weight and efficient in-band network telemetry in programmable data plane — *IEEE VTC*. [Paper](https://doi.org/10.1109/VTC2020-Fall49728.2020.9348823)
-- **INT-filter** — Mitigating data collection overhead for high-resolution INT — *IEEE GLOBECOM*. [Paper](https://doi.org/10.1109/GLOBECOM42002.2020.9348029)
+- **INT-filter** — Mitigating data collection overhead for high-resolution INT — *IEEE GLOBECOM*. [Paper](https://doi.org/10.1109/GLOBECOM42002.2020.9348029) [Code](https://github.com/graytower/INT_FILTER)
 - **Patcher** — Towards fault-tolerant probing planning for in-band network telemetry — *IEEE LATINCOM*. [Paper](https://doi.org/10.1109/LATINCOM50620.2020.9282348)
 - **NetView** — Towards on-demand network-wide telemetry in the data center — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2020.107386)
 - A SmartNIC-accelerated monitoring platform for in-band network telemetry — *IEEE LANMAN*. [Paper](https://doi.org/10.1109/LANMAN49260.2020.9153279)
