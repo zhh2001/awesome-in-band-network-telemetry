@@ -23,7 +23,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **FreshINT** — Freshness-aware early reporting in in-band network telemetry systems — *IEEE INFOCOM*. [Paper](https://doi.org/10.1109/INFOCOM59046.2026.11571376)
 - **INTo6** — In-band network telemetry over IPv6 — *IEEE WCNC*. [Paper](https://doi.org/10.1109/WCNC65185.2026.11555103)
 - **AI-INT** — An AI-driven telemetry framework for programmable networks — *ICDCIT*. [Paper](https://doi.org/10.1007/978-3-032-16632-6_20)
-- Leveraging FPGA-based SmartNICs for low-latency in-band network telemetry — *ICIN*. [Paper](https://doi.org/10.1109/ICIN69025.2026.11481846)
+- Leveraging FPGA-based SmartNICs for low-latency in-band network telemetry — *ICIN*. [Paper](https://doi.org/10.1109/ICIN69025.2026.11481846) [Code](https://github.com/Excel3884/P4-Implementation-of-In-band-Telemetry-on-AMD-Alveo-U280)
 
 ### 2025
 
