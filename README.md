@@ -148,7 +148,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **INT-path** — Towards optimal path planning for in-band network-wide telemetry — *IEEE INFOCOM*. [Paper](https://doi.org/10.1109/INFOCOM.2019.8737529) [Code](https://github.com/graytower/INT_PATH)
 - **INTOPP** — Orchestrating in-band data plane telemetry with ML — *IEEE Communications Letters*. [Paper](https://doi.org/10.1109/LCOMM.2019.2946562) [Code](https://github.com/mcluizelli/comml-int19)
 - A bandwidth-efficient INT system for tracking the rules matched by the packets of a flow — *IEEE GLOBECOM*. [Paper](https://doi.org/10.1109/GLOBECOM38437.2019.9013581)
-- Programmable event detection for in-band network telemetry — *IEEE CloudNet*. [Paper](https://doi.org/10.1109/CloudNet47604.2019.9064137)
+- Programmable event detection for in-band network telemetry — *IEEE CloudNet*. [Paper](https://doi.org/10.1109/CloudNet47604.2019.9064137) [Code](https://github.com/jonavest/int-afxdp-kafka)
 - An optimization-based approach for efficient network monitoring using in-band network telemetry — *JISA*. [Paper](https://doi.org/10.1186/s13174-019-0112-0)
 - Real-time and fine-grained network monitoring using in-band network telemetry — *IJNM*. [Paper](https://doi.org/10.1002/nem.2080)
 
