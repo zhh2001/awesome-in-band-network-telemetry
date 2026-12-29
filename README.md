@@ -57,7 +57,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **SFANT** — A SRv6-based flexible and active network telemetry scheme in PDP — *IEEE TNSE*. [Paper](https://doi.org/10.1109/TNSE.2023.3277000)
 - **INT-Label** — Lightweight in-band network-wide telemetry via distributed labeling — *IEEE TPDS*. [Paper](https://doi.org/10.1109/TPDS.2024.3367933) [Code](https://github.com/graytower/INT_LABEL)
 - **INT-Segment** — MTU-adaptive in-band network-wide telemetry — *IEEE/ACM ToN*. [Paper](https://doi.org/10.1109/TNET.2024.3351672)
-- **P4InfoSen-INT** — Information-sensitive INT in P4-based programmable data plane — *IEEE/ACM ToN*. [Paper](https://doi.org/10.1109/TNET.2024.3448244)
+- **P4InfoSen-INT** — Information-sensitive INT in P4-based programmable data plane — *IEEE/ACM ToN*. [Paper](https://doi.org/10.1109/TNET.2024.3448244) [Code](https://github.com/USTC-INFINITELAB/P4InfoSen-INT)
 - **OffsetINT** — Achieving high accuracy and low bandwidth for in-band network telemetry — *IEEE TSC*. [Paper](https://doi.org/10.1109/TSC.2023.3323697)
 - **CLINT** — Controller-assisted lightweight in-band network telemetry — *IEEE Access*. [Paper](https://doi.org/10.1109/ACCESS.2024.3385674)
 - **INTaaS** — Provisioning in-band network telemetry as a service via online learning — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2024.110211)
