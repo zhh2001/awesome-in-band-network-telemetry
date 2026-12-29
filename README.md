@@ -114,7 +114,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 
 - **SR-INT** — Highly-efficient and adaptive network monitoring: when INT meets SR — *IEEE TNSM*. [Paper](https://doi.org/10.1109/TNSM.2021.3069000)
 - **LossSight** — A packet loss monitoring system for INT — *IEEE TNSM*. [Paper](https://doi.org/10.1109/TNSM.2021.3125012) [Code](https://github.com/lzhtan/LossSight)
-- **UE-INT** — Extending P4 in-band telemetry to user equipment for latency- and localization-aware autonomous networking with AI forecasting — *JOCN*. [Paper](https://doi.org/10.1364/JOCN.425891)
+- **UE-INT** — Extending P4-based INT to user equipment for latency- and localization-aware autonomous networking with AI forecasting — *JOCN*. [Paper](https://doi.org/10.1364/JOCN.425891)
 - **PFA-INT** — Lightweight in-band network telemetry with per-flow aggregation — *IEEE NFV-SDN*. [Paper](https://doi.org/10.1109/NFV-SDN53031.2021.9665016)
 - **C-INT** — An efficient cluster based in-band network telemetry — *HotICN*. [Paper](https://doi.org/10.1109/HotICN53262.2021.9680854)
 - **P<sup>2</sup>INT** — Near-optimal probing planning for in-band network telemetry — *IEEE Communications Letters*. [Paper](https://doi.org/10.1109/LCOMM.2021.3053485)
