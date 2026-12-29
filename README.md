@@ -116,7 +116,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **C-INT** — An efficient cluster based in-band network telemetry — *HotICN*. [Paper](https://doi.org/10.1109/HotICN53262.2021.9680854)
 - **P<sup>2</sup>INT** — Near-optimal probing planning for in-band network telemetry — *IEEE Communications Letters*. [Paper](https://doi.org/10.1109/LCOMM.2021.3053485)
 - **GPINT** — Efficient network monitoring via in-band telemetry — *DRCN*. [Paper](https://doi.org/10.1109/DRCN51631.2021.9477344)
-- **MPINT** — Multipath in-band network telemetry — *IEEE INFOCOM Workshops*. [Paper](https://doi.org/10.1109/INFOCOMWKSHPS51825.2021.9484494)
+- **MPINT** — Multipath in-band network telemetry — *IEEE INFOCOM Workshops*. [Paper](https://doi.org/10.1109/INFOCOMWKSHPS51825.2021.9484494) [Code](https://github.com/graytower/MPINT)
 - **VXLAN-based INT** — INT for overlay network monitoring — *IEEE INFOCOM Workshops*. [Paper](https://doi.org/10.1109/INFOCOMWKSHPS51825.2021.9484508)
 - **INT-probe** — Lightweight in-band network-wide telemetry with stationary probes — *IEEE ICDCS*. [Paper](https://doi.org/10.1109/ICDCS51616.2021.00090)
 - **LINT** — Accuracy-adaptive and lightweight in-band network telemetry — *IFIP/IEEE IM*. [Paper](https://ieeexplore.ieee.org/document/9464012)
