@@ -130,7 +130,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 
 - **Sel-INT** — A runtime-programmable selective in-band network telemetry system — *IEEE TNSM*. [Paper](https://doi.org/10.1109/TNSM.2019.2953327)
 - **ProML-INT** — Programmable multilayer INT: an enabler for AI-assisted network automation — *IEEE ComMag*. [Paper](https://doi.org/10.1109/MCOM.001.1900365)
-- **PINT** — Probabilistic in-band network telemetry — *ACM SIGCOMM*. [Paper](https://doi.org/10.1145/3387514.3405894)
+- **PINT** — Probabilistic in-band network telemetry — *ACM SIGCOMM*. [Paper](https://doi.org/10.1145/3387514.3405894) [Code](https://github.com/ProbabilisticINT/Mininet-PINT)
 - **FS-INT** — Flexible sampling-based in-band network telemetry in programmable data plane — *ICT Express*. [Paper](https://doi.org/10.1016/j.icte.2019.08.005)
 - **S-INT** — Towards in-band telemetry for self-driving wireless networks — *IEEE INFOCOM Workshops*. [Paper](https://doi.org/10.1109/INFOCOMWKSHPS50562.2020.9162923)
 - **Fast-INT** — Light-weight and efficient in-band network telemetry in programmable data plane — *IEEE VTC*. [Paper](https://doi.org/10.1109/VTC2020-Fall49728.2020.9348823)
