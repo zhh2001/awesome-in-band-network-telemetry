@@ -6,6 +6,10 @@ A curated chronological list of research papers that explicitly study **In-band 
 
 ## Papers
 
+### 2027
+
+- **INT-react** — An O(E) path planner for SR-driven lightweight network-wide telemetry with IP-in-IP at scale — *IEEE ToN*. [Paper](https://doi.org/10.1109/TON.2026.3761670)
+
 ### 2026
 
 - **TT-INT** — A time-threshold-based lightweight INT scheme for P4-enabled programmable networks — *IEEE TNSM*. [Paper](https://doi.org/10.1109/TNSM.2026.3688086) [Code](https://github.com/zhh2001/TT-INT)
