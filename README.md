@@ -60,7 +60,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **P4InfoSen-INT** — Information-sensitive INT in P4-based programmable data plane — *IEEE/ACM ToN*. [Paper](https://doi.org/10.1109/TNET.2024.3448244) [Code](https://github.com/USTC-INFINITELAB/P4InfoSen-INT)
 - **OffsetINT** — Achieving high accuracy and low bandwidth for in-band network telemetry — *IEEE TSC*. [Paper](https://doi.org/10.1109/TSC.2023.3323697)
 - **CLINT** — Controller-assisted lightweight in-band network telemetry — *IEEE Access*. [Paper](https://doi.org/10.1109/ACCESS.2024.3385674)
-- **FINT** — P4 FANET In-band Telemetry for AI-assisted wireless link failure forecasting and recovery — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2024.110599)
+- **FINT** — P4 FANET INT for AI-assisted wireless link failure forecasting and recovery — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2024.110599)
 - **INTaaS** — Provisioning in-band network telemetry as a service via online learning — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2024.110211)
 - **SPAN** — Reducing the INT overhead through the spatial sampling — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2024.110269)
 - **uINT** — Utility-based sampling rate allocation in INT for high network visibility — *ICT Express*. [Paper](https://doi.org/10.1016/j.icte.2023.06.008)
