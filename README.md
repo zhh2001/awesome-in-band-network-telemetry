@@ -96,7 +96,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 
 ### 2022
 
-- **FINT** — Flexible in-band network telemetry method for data center network — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2022.109232)
+- **FINT** — Flexible in-band network telemetry method for data center network — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2022.109232) [Code](https://github.com/XieShengxu/FINT)
 - **IntOpt** — INT optimization framework to monitor network slices using P4 — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2022.109214)
 - **FindINT** — Detect and locate the lost in-band network telemetry packet — *IEEE Networking Letters*. [Paper](https://doi.org/10.1109/LNET.2021.3067343)
 - **INT-react** — An O(E) path planner for resilient network-wide telemetry over megascale networks — *IEEE ICNP*. [Paper](https://doi.org/10.1109/ICNP55882.2022.9940409)
