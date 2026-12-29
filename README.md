@@ -55,7 +55,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 
 - **AdapINT** — A flexible and adaptive INT system based on deep reinforcement learning — *IEEE TNSM*. [Paper](https://doi.org/10.1109/TNSM.2024.3427403)
 - **SFANT** — A SRv6-based flexible and active network telemetry scheme in PDP — *IEEE TNSE*. [Paper](https://doi.org/10.1109/TNSE.2023.3277000)
-- **INT-Label** — Lightweight in-band network-wide telemetry via distributed labeling — *IEEE TPDS*. [Paper](https://doi.org/10.1109/TPDS.2024.3367933)
+- **INT-Label** — Lightweight in-band network-wide telemetry via distributed labeling — *IEEE TPDS*. [Paper](https://doi.org/10.1109/TPDS.2024.3367933) [Code](https://github.com/graytower/INT_LABEL)
 - **INT-Segment** — MTU-adaptive in-band network-wide telemetry — *IEEE/ACM ToN*. [Paper](https://doi.org/10.1109/TNET.2024.3351672)
 - **P4InfoSen-INT** — Information-sensitive INT in P4-based programmable data plane — *IEEE/ACM ToN*. [Paper](https://doi.org/10.1109/TNET.2024.3448244)
 - **OffsetINT** — Achieving high accuracy and low bandwidth for in-band network telemetry — *IEEE TSC*. [Paper](https://doi.org/10.1109/TSC.2023.3323697)
