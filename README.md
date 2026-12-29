@@ -36,7 +36,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **Cache-INT** — In-network caching-enabled in-band network telemetry — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2025.111404)
 - **Probe-Optimizer** — Discovering important nodes for proactive INT to achieve better probe orchestration — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2024.110935)
 - **FANT** — Flexible active in-band network telemetry — *Computer Communications*. [Paper](https://doi.org/10.1016/j.comcom.2025.108336)
-- **INT-LLPP** — Lightweight INT with low-latency and low-overhead path planning — *Computer Communications*. [Paper](https://doi.org/10.1016/j.comcom.2025.108142)
+- **INT-LLPP** — Lightweight INT with low-latency and low-overhead path planning — *Computer Communications*. [Paper](https://doi.org/10.1016/j.comcom.2025.108142) [Code](https://github.com/785150084/INT-LLPP)
 - **EvoTrace** — A lightweight INT method based on nonlinear embedding and batch processing — *Computer Science*. [Paper](https://doi.org/10.11896/jsjkx.240100164)
 - **INT-MC** — Low-overhead INT based on matrix completion — *ACM SIGMETRICS*. [Paper](https://doi.org/10.1145/3726854.3727291)
 - **FAT-INT** — Frequency-aware and item-wise INT for low-overhead and accurate measurement — *ACM CoNEXT*. [Paper](https://doi.org/10.1145/3749218)
