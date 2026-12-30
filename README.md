@@ -39,7 +39,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **INT-LLPP** — Lightweight INT with low-latency and low-overhead path planning — *Computer Communications*. [Paper](https://doi.org/10.1016/j.comcom.2025.108142) [Code](https://github.com/785150084/INT-LLPP)
 - **EvoTrace** — A lightweight INT method based on nonlinear embedding and batch processing — *Computer Science*. [Paper](https://doi.org/10.11896/jsjkx.240100164)
 - **INT-MC** — Low-overhead INT based on matrix completion — *ACM SIGMETRICS*. [Paper](https://doi.org/10.1145/3726854.3727291)
-- **FAT-INT** — Frequency-aware and item-wise INT for low-overhead and accurate measurement — *ACM CoNEXT*. [Paper](https://doi.org/10.1145/3749218)
+- **FAT-INT** — Frequency-aware and item-wise in-band network telemetry for low-overhead and accurate measurement — *ACM CoNEXT*. [Paper](https://doi.org/10.1145/3749218) [Code](https://github.com/keemeew/FAT-INT)
 - **AMSO-INT** — Reinforcement learning-driven dynamic adaptive in-band telemetry — *NAIC*. [Paper](https://doi.org/10.1145/3748273.3749207)
 - **Int-Selection** — Passive in-band network-wide telemetry based on flow selection — *IEEE/ACM IWQoS*. [Paper](https://doi.org/10.1109/IWQoS65803.2025.11143315)
 - **Planner** — A generative graph learning framework for noisy and dynamic INT — *IEEE ICNP*. [Paper](https://doi.org/10.1109/ICNP65844.2025.11192325)
