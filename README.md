@@ -68,7 +68,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **OpenINT** — Dynamic INT with lightweight deployment and flexible planning — *IEEE INFOCOM*. [Paper](https://doi.org/10.1109/INFOCOM52122.2024.10621221)
 - **INToSR** — Building a novel in-band network telemetry over SRv6 — *IEEE ISPA*. [Paper](https://doi.org/10.1109/ISPA63168.2024.00236)
 - **SecPro-INT** — Secure programmable in-band network telemetry method — *ICCC*. [Paper](https://doi.org/10.1109/ICCC62609.2024.10941751)
-- **ID-INT** — Secure inter-domain in-band telemetry — *CNSM*. [Paper](https://doi.org/10.23919/CNSM62983.2024.10814310)
+- **ID-INT** — Secure inter-domain in-band telemetry — *CNSM*. [Paper](https://doi.org/10.23919/CNSM62983.2024.10814310) [Code](https://github.com/netsys-lab/id-int-spec)
 - **SF-INT** — An integrated solution for high-efficiency in-band network telemetry — *APNet*. [Paper](https://doi.org/10.1145/3663408.3663425)
 - Lightweight INT on the Tofino programmable switch — *ACM MobiCom*. [Paper](https://doi.org/10.1145/3636534.3696729)
 - P4-based INT for FPGAs in the Open Cloud Testbed and FABRIC — *IEEE INFOCOM Workshops*. [Paper](https://doi.org/10.1109/INFOCOMWKSHPS61880.2024.10620664)
