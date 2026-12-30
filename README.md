@@ -82,7 +82,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **Sel-INTO** — How to use INT wisely: network-wise orchestration of Sel-INT — *IEEE/ACM ToN*. [Paper](https://doi.org/10.1109/TNET.2022.3194086)
 - **SINT** — Toward a blockchain-based secure in-band network telemetry architecture — *IEEE TIFS*. [Paper](https://doi.org/10.1109/TIFS.2023.3269891)
 - **SketchINT** — Empowering INT with TowerSketch for per-flow per-switch measurement — *IEEE TPDS*. [Paper](https://doi.org/10.1109/TPDS.2023.3303924) [Code](https://github.com/SketchINT-code/SketchINT)
-- **DeltaINT** — A general delta-based INT framework with low bandwidth overhead — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2023.109573) [Code](https://github.com/LGN520/deltaint)
+- **DeltaINT** — A general delta-based INT framework — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2023.109573) [Code](https://github.com/LGN520/deltaint)
 - **SONM-SR-INT** — Selective and on-demand network measurement with SRv6 and INT — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2023.109914)
 - **DUNE** — Improving accuracy for Sketch-INT network measurement systems — *IEEE INFOCOM*. [Paper](https://doi.org/10.1109/INFOCOM53939.2023.10229098) [Code](https://github.com/DuneHPCC724/Dune)
 - **SD-INT** — Towards lightweight network-wide passive INT in the self-driving way — *IEEE ICNP*. [Paper](https://doi.org/10.1109/ICNP59255.2023.10355635)
