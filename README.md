@@ -89,7 +89,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **INT-Balance** — In-band network-wide telemetry with balanced monitoring path planning — *IEEE ICC*. [Paper](https://doi.org/10.1109/ICC45041.2023.10279077)
 - **INTView** — Adaptive planner for in-band network telemetry without detours — *IEEE ICC*. [Paper](https://doi.org/10.1109/ICC45041.2023.10279624)
 - **SaR4IO** — INT overhead reduction based on data flows sampling and recovering — *IEEE NetSoft*. [Paper](https://doi.org/10.1109/NetSoft57336.2023.10175471)
-- **DINT** — A dynamic algorithm for in-band network telemetry — *SBRC*. [Paper](https://doi.org/10.5753/sbrc.2023.531)
+- **DINT** — A dynamic algorithm for in-band network telemetry — *SBRC*. [Paper](https://doi.org/10.5753/sbrc.2023.531) [Code](https://github.com/HenriqueBBrum/DINT)
 - **MPolKA-INT** — Stateless multipath source routing for in-band network telemetry — *AINA*. [Paper](https://doi.org/10.1007/978-3-031-28451-9_45) [Code](https://github.com/nerds-ufes/mpolka-int)
 - **NetworkSight** — Fast and on-demand network-wide telemetry via cluster based path planning — *JIT*. [Paper](https://doi.org/10.53106/160792642023112406016)
 - **LB-LossSight** — An INT-based packet loss monitoring system for data center networks implementing fine-grained multi-path routing — *Internet Technology Letters*. [Paper](https://doi.org/10.1002/itl2.393)
