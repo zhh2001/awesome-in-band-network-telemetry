@@ -16,7 +16,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 - **SecureINT** — Toward security-enhanced INT in programmable networks — *IEEE TNSM*. [Paper](https://doi.org/10.1109/TNSM.2024.3504563) [Code](https://github.com/JiangYingEr/SecureINT)
 - **Deep-INT** — A generic and tunable in-band network telemetry orchestration system — *IEEE ToN*. [Paper](https://doi.org/10.1109/TON.2026.3755029) [Code](https://github.com/anonymous-9090/Deep-INT)
 - **SRv6-INTO** — High-yield in-band network telemetry in resource constrained IPv6 networks — *IEEE TMC*. [Paper](https://doi.org/10.1109/TMC.2026.3740290)
-- **CASINT** — Congestion-aware selective INT for low traffic overhead and high-accuracy anomaly detection — *IEEE TVT*. [Paper](https://doi.org/10.1109/TVT.2026.3713202)
+- **CASINT** — Congestion-Aware Selective In-Band Network Telemetry — *IEEE TVT*. [Paper](https://doi.org/10.1109/TVT.2026.3713202)
 - **INTpress** — Compression-based quantized INT for low bandwidth overhead monitoring — *IEEE TCC*. [Paper](https://doi.org/10.1109/TCC.2026.3690765) [Code](https://github.com/Chanbin-Bae/INTpress)
 - **INTDirector** — Achieving lightweight INT with superior coverage — *Computer Networks*. [Paper](https://doi.org/10.1016/j.comnet.2026.112551)
 - **SPRINT** — Line-rate in-band network telemetry recovery for application optimization — *IEEE INFOCOM*. [Paper](https://doi.org/10.1109/INFOCOM59046.2026.11571646)
