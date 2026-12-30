@@ -159,7 +159,7 @@ A curated chronological list of research papers that explicitly study **In-band 
 
 - **sINT** — Selective in-band network telemetry for overhead reduction — *IEEE CloudNet*. [Paper](https://doi.org/10.1109/CloudNet.2018.8549351)
 - **POINT** — An intent-driven framework for integrated packet-optical in-band network telemetry — *IEEE ICC*. [Paper](https://doi.org/10.1109/ICC.2018.8422785)
-- **INTCollector** — A high-performance collector for in-band network telemetry — *CNSM*. [Paper](https://ieeexplore.ieee.org/document/8584997)
+- **INTCollector** — A high-performance collector for in-band network telemetry — *CNSM*. [Paper](https://ieeexplore.ieee.org/document/8584997) [Code](https://gitlab.com/tunv_ebpf/BPFCollector)
 - A practical implementation of in-band network telemetry in Open vSwitch — *IEEE CloudNet*. [Paper](https://doi.org/10.1109/CloudNet.2018.8549431)
 
 ## Inclusion Criteria
